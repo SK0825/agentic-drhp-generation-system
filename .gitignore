@@ -1,0 +1,28 @@
+# Secrets — never commit your API key
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+
+# Generated output and cache (reproducible, not source)
+output/
+!output/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
